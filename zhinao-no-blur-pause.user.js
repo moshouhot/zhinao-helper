@@ -1,7 +1,7 @@
 // ==UserScript==
-// @name         知鸟学习平台 - 失去焦点/切屏不暂停
+// @name         知鸟学习助手
 // @namespace    https://www.zhi-niao.com/
-// @version      1.3.0
+// @version      1.3.1
 // @description  阻止知鸟学习平台 (zhi-niao.com) 强制全屏防切屏弹窗与失焦暂停，移除页面水印，解锁进度条拖拽，并支持 1X~3X 预设及自定义倍速播放
 // @author       moshouhot
 // @license      MIT

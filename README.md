@@ -1,4 +1,4 @@
-# 知鸟学习平台增强脚本 (ZhiNiao Helper)
+# 知鸟学习助手 (ZhiNiao Helper)
 
 适用于知鸟学习平台（`*.zhi-niao.com`）的油猴（Tampermonkey / Violentmonkey）用户脚本。
 
